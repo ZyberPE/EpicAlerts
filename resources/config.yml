@@ -1,0 +1,42 @@
+datetime-format: "H:i:s"
+
+Motd:
+  enabled: true
+  message: "&e[{TIME}] &aWelcome! &b[{TOTALPLAYERS}/{MAXPLAYERS}]"
+
+FirstJoin:
+  enabled: true
+  broadcast: true
+  message: "&6{PLAYER} joined for the first time!"
+
+Join:
+  enabled: true
+  broadcast: true
+  message: "&a{PLAYER} joined the game"
+
+Quit:
+  enabled: true
+  broadcast: true
+  message: "&c{PLAYER} left the game"
+
+WorldChange:
+  enabled: true
+  broadcast: true
+  message: "&e{PLAYER} moved from &c{ORIGIN} &eto &a{TARGET}"
+
+Death:
+  enabled: true
+  broadcast: true
+  default: "&c{PLAYER} died"
+  kill: "&c{PLAYER} was killed by {KILLER}"
+  suffocation: "&c{PLAYER} suffocated"
+  fall: "&c{PLAYER} fell from a high place"
+  fire: "&c{PLAYER} went up in flames"
+  contact: "&c{PLAYER} was killed by {BLOCK}"
+  onfire: "&c{PLAYER} burned"
+  lava: "&c{PLAYER} tried to swim in lava"
+  drowning: "&c{PLAYER} drowned"
+  explosion: "&c{PLAYER} exploded"
+  void: "&c{PLAYER} fell into the void"
+  suicide: "&c{PLAYER} committed suicide"
+  magic: "&c{PLAYER} was killed by a spell"
